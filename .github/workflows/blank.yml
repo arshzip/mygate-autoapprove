@@ -33,4 +33,5 @@ jobs:
           USER_ID: ${{ secrets.USER_ID }}
           FLAT_ID: ${{ secrets.FLAT_ID }}
         run: |
-          echo ${#USER_ID}
+          chmod +x ./mgapprove.sh
+          ./mgapprove.sh
