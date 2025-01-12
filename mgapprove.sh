@@ -5,8 +5,7 @@ for ((i=1; i<=20; i++)); do
   endTime=$((startTime + 86400))
 
   echo "Sending request #$i with startTime: $startTime and endTime: $endTime"
-  echo "userid"
-  echo $USER_ID
+  
   curl -sS \
     --request POST \
     --url https://ack.mygate.in/preapprove/v2/send \
