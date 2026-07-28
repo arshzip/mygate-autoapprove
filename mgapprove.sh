@@ -21,5 +21,5 @@ for ((i=1; i<=20; i++)); do
     --header "user-agent: okhttp/4.9.0" \
     --data "{\"userid\":\"$USER_ID\",\"flatid\":\"$FLAT_ID\",\"startTime\":\"$startTime\",\"endTime\":\"$endTime\",\"userTypeId\":\"1008\",\"gateMessageType\":\"2305\",\"isDeliveryDelegated\":\"0\",\"isMulti\":0}"
 
-  sleep 1
+  sleep 5
 done
